@@ -6,7 +6,7 @@
         source = {
           git = {
             git = "https://github.com/CatalaLang/tree-sitter-catala.git",
-            rev = "23620887b1684ee2f0563f505b8b4190e8e0a423",
+            rev = "0aad82f615139d3889157c8dc11a63fae74f201e",
             subdir = "catala_en",
           }
         }
@@ -18,7 +18,7 @@
         source = {
           git = {
             git = "https://github.com/CatalaLang/tree-sitter-catala.git",
-            rev = "23620887b1684ee2f0563f505b8b4190e8e0a423",
+            rev = "0aad82f615139d3889157c8dc11a63fae74f201e",
             subdir = "catala_fr",
           }
         }
@@ -30,7 +30,7 @@
         source = {
           git = {
             git = "https://github.com/CatalaLang/tree-sitter-catala.git",
-            rev = "23620887b1684ee2f0563f505b8b4190e8e0a423",
+            rev = "0aad82f615139d3889157c8dc11a63fae74f201e",
             subdir = "catala_pl",
           }
         }
